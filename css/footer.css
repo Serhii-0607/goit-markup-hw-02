@@ -2,6 +2,7 @@
  background-color: #2e2f42;
 }
 
-.footer-logo .footer-slogan {
+.footer-logo,
+.footer-slogan {
  color: #f4f4fd;
 }
